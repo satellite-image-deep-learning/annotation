@@ -38,7 +38,8 @@ Relatively few annotation tools support Geotiffs directly. If not in this list, 
 * [Kili](https://kili-technology.com/) -> see their docs for importing multi-layer geosat assets
 * [labelbox.com](https://labelbox.com/) -> watch their webcast on building AI products from the ground up
 * [diffgram](https://github.com/diffgram/diffgram) describes itself as a complete training data platform for machine learning delivered as a single application, supports [streaming data to pytorch & tensorflow](https://medium.com/diffgram/stream-training-data-to-your-models-with-diffgram-f0f25f6688c5). [COGS can be annotated](https://diffgram.readme.io/docs/geospatial-annotation-guide)
-* [iris](https://github.com/ESA-PhiLab/iris) -> Tool for manual image segmentation and classification of satellite imagery
+* [Supervisely](https://docs.supervisely.com/use-cases/geospatial/geospatial-data) -> supports georeferenced satellite imagery, DTM elevation data, and OpenStreetMap vector annotations.
+* [iris](https://github.com/gt-csse/iris) -> Semi-automatic tool for manual segmentation of multi-spectral and geo-spatial imagery.
 * If you are considering building an in house annotation platform [read this article](https://medium.com/earthcube-stories/ai-products-and-remote-sensing-yes-it-is-hard-and-yes-you-need-a-good-infra-4b5d6cf822f1). Used PostGis database, GeoJson format and GIS standard in a stateless architecture
 * [satellite-imagery-labeling-tool](https://github.com/microsoft/satellite-imagery-labeling-tool) -> from Microsoft, this is a lightweight web-interface for creating and sharing vector annotations over satellite/aerial imagery scenes
 * [RSLabel](https://github.com/yonglinZ/RSLabel) -> remote sensing (RS) image annotation tool for deep learning
