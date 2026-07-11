@@ -79,6 +79,8 @@ Relatively few annotation tools support Geotiffs directly. If not in this list, 
 * [gradio_image_annotator](https://github.com/edgarGracia/gradio_image_annotator) -> A Gradio component that can be used to annotate images with bounding boxes.
 * [digitalsreeni-image-annotator](https://github.com/bnsreenu/digitalsreeni-image-annotator) -> A python based GUI to annotate images and save annotations as COCO style JSON format.
 * [Tator](https://github.com/stephansturges/Tator) -> Yolo annotation tool with CLIP and SAM on the backend to auto-annotate
+* [Image Annotator (IAODF)](https://github.com/mburges-cvl/WACV_IAODF) -> Interactive object annotation for aerial and satellite imagery using positive and negative box or point samples with RT-DETR.
+* [iSAGE](https://github.com/osmarluiz/iSAGE) -> Human-in-the-loop semantic segmentation framework for remote sensing imagery that iteratively trains models from sparse expert point annotations on prediction errors.
 
 ## Cloud hosted tools & services
 Several open source tools are also available on the cloud, including CVAT, label-studio & Diffgram. In general cloud solutions will provide a lot of infrastructure and storage for you, as well as integration with outsourced annotators.
