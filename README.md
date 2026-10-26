@@ -81,6 +81,10 @@ Relatively few annotation tools support Geotiffs directly. If not in this list, 
 * [Tator](https://github.com/stephansturges/Tator) -> Yolo annotation tool with CLIP and SAM on the backend to auto-annotate
 * [Image Annotator (IAODF)](https://github.com/mburges-cvl/WACV_IAODF) -> Interactive object annotation for aerial and satellite imagery using positive and negative box or point samples with RT-DETR.
 * [iSAGE](https://github.com/osmarluiz/iSAGE) -> Human-in-the-loop semantic segmentation framework for remote sensing imagery that iteratively trains models from sparse expert point annotations on prediction errors.
+* [Satellite, DTM & OSM — Supervisely Apps Collection](https://github.com/supervisely-ecosystem/slyosm) -> Supervisely workflow for downloading georeferenced satellite imagery, terrain data and OpenStreetMap vectors, annotating them and exporting annotations back to OSM XML.
+* [SAM Segmenter](https://github.com/Mohab666/SAM-geospatial-annotation-tool) -> Interactive SAM-based annotation tool for standard and geospatial imagery with point and box prompts, multi-class labels, undo history and exports including COCO, Pascal VOC and CSV.
+* [UAIV-Labeler](https://github.com/JennyZhang0810/UAIV-Labeler) -> Metadata-aware annotation and review platform for UAV remote-sensing datasets, supporting boxes, rotated boxes, polygons, model-assisted labelling and common detection and segmentation exports.
+* [STACNotator](https://github.com/RAAPID-ORG/stacnotator) -> NASA Harvest's self-hosted platform for task-based annotation of geospatial imagery from STAC catalogues, using OpenLayers, TiTiler and PostGIS.
 
 ## Cloud hosted tools & services
 Several open source tools are also available on the cloud, including CVAT, label-studio & Diffgram. In general cloud solutions will provide a lot of infrastructure and storage for you, as well as integration with outsourced annotators.
